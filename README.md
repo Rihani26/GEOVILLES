@@ -1,7 +1,7 @@
 # GéoVilles FR 🗺️
 
 Application web cartographique permettant de visualiser les communes françaises selon leur nom.  
-Projet réalisé dans le cadre du TP Webmapping — **ESTIAM Paris / GeoData Paris**.
+Projet réalisé dans le cadre du TP Webmapping — ** GeoData Paris**.
 
 ## Stack technique
 
